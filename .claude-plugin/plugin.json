@@ -1,0 +1,11 @@
+{
+  "name": "dev-skills-steroid",
+  "version": "1.0.0",
+  "description": "Ship cleaner code with ten specialist skills that review, debug, test and document like a senior teammate.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
